@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DantasTec Informática | Soluções em TI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+    .brand-title{font-size:3.2rem;font-weight:800;letter-spacing:.6px;animation:fadeUp .8s ease-out both}
+    .brand-accent{color:#22c55e}
+    .brand-light{font-weight:300}
+    .brand-sub{margin-top:10px;font-size:1.05rem;color:#e5e7eb;opacity:.95;animation:fadeUp .9s ease-out both}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    a { text-decoration: none; }
+
+    header {
+      background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.9)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      padding: 100px 20px 90px;
+      text-align: center;
+      color: #fff;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 30px; }
+    .cta {
+      background: #22c55e;
+      color: #062e16;
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-weight: 700;
+      display: inline-block;
+      transition: 0.3s;
+    }
+    .cta:hover { transform: scale(1.05); background: #16a34a; }
+
+    section { padding: 70px 20px; max-width: 1200px; margin: auto; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card h3 { color: #38bdf8; margin-bottom: 10px; }
+
+    .prices {
+      background: #020617;
+      border-radius: 20px;
+      padding: 40px;
+      margin-top: 40px;
+    }
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+    .price {
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      padding: 25px;
+      text-align: center;
+    }
+    .price h4 { color: #22c55e; font-size: 1.2rem; }
+    .price span { font-size: 2rem; font-weight: 700; display: block; margin: 15px 0; }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .about div h2 { margin-bottom: 15px; color: #38bdf8; }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #22c55e;
+      color: #062e16;
+      padding: 15px 22px;
+      border-radius: 50px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      z-index: 999;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(34,197,94,0); }
+      100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+      .brand-title{font-size:2.2rem}
+      .brand-sub{font-size:.95rem}
+      .about { grid-template-columns: 1fr; }
+    }
+      .about { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 class="brand-title">Dantas<span class="brand-accent">Tec</span> <span class="brand-light">Informática</span></h1>
+    <p class="brand-sub">Soluções em TI há <strong>20 anos</strong> • Consultoria próxima, acessível e focada em resolver seu problema</p>
+    <div style="margin-top:30px; display:flex; justify-content:center; gap:15px; flex-wrap:wrap;">
+      <a class="cta" href="https://wa.me/5562985480467" target="_blank">📲 Atendimento Imediato</a>
+      <span style="background:#020617; border:1px solid #1e293b; padding:15px 22px; border-radius:50px; font-weight:600;">✔ Garantia de Serviço</span>
+    </div>
+    <p>Há <strong>20 anos</strong> ajudando pessoas e empresas com soluções em Tecnologia da Informação de forma <strong>próxima, acessível e sem complicação</strong>.</p>
+    <a class="cta" href="https://wa.me/5562985480467" target="_blank">Fale com um Especialista</a>
+  </header>
+
+  <section style="background: linear-gradient(rgba(2,6,23,0.85), rgba(2,6,23,0.9)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; border-radius: 24px;">
+    <h2 style="text-align:center; margin-bottom:20px; color:#38bdf8;">Nossos Serviços</h2>
+    <p style="text-align:center; max-width:700px; margin:0 auto 40px; color:#cbd5f5;">Atendimento humano, explicação clara e soluções práticas para o seu dia a dia. Aqui você fala direto com quem resolve.</p>
+    <div class="services">
+      <div class="card">
+        <h3>Formatação & Manutenção</h3>
+        <p>Formatação completa, otimização, backup e instalação de programas essenciais.</p>
+      </div>
+      <div class="card">
+        <h3>Redes & Infraestrutura</h3>
+        <p>Configuração de redes, Wi‑Fi, cabeamento, segurança e compartilhamentos.</p>
+      </div>
+      <div class="card">
+        <h3>Sistemas de Gestão</h3>
+        <p>Implantação, suporte e treinamento em sistemas de gestão empresarial.</p>
+      </div>
+      <div class="card">
+        <h3>Desenvolvimento Web</h3>
+        <p>Landing pages modernas, rápidas e focadas em conversão de clientes.</p>
+      </div>
+    </div>
+
+    <div class="prices">
+      <h2 style="text-align:center; color:#22c55e;">Preços Atrativos</h2>
+      <div class="price-grid">
+        <div class="price">
+          <h4>Formatação</h4>
+          <span>R$ 150</span>
+          <p>Entrega rápida e computador otimizado</p>
+        </div>
+        <div class="price">
+          <h4>Suporte Técnico</h4>
+          <span>R$ 80/h</span>
+          <p>Atendimento especializado</p>
+        </div>
+        <div class="price">
+          <h4>Redes</h4>
+          <span>R$ 200+</span>
+          <p>Projeto sob medida</p>
+        </div>
+        <div class="price">
+          <h4>Landing Page</h4>
+          <span>R$ 500</span>
+          <p>Design moderno e responsivo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" style="background:#020617; border-radius:24px; padding:60px 40px;">
+    <div>
+      <h2>Consultoria Próxima e Acessível</h2>
+      <p>Mais do que suporte técnico, oferecemos <strong>consultoria de verdade</strong>. Explicamos, orientamos e indicamos a melhor solução sem empurrar serviços desnecessários.</p>
+      <p><strong>Garantia de qualidade</strong> em todos os serviços prestados e suporte pós‑entrega.</p>
+    </div>
+    <div>
+      <h2>Compromisso com Resultado</h2>
+      <p>Nosso foco é entregar soluções que realmente funcionam, com segurança, desempenho e custo-benefício.</p>
+    </div>
+  </section>
+
+  <section style="max-width:1200px; margin:auto; padding:70px 20px;">
+    <h2 style="text-align:center; color:#38bdf8; margin-bottom:40px;">Como Funciona</h2>
+    <div class="services">
+      <div class="card"><h3>1️⃣ Você chama no WhatsApp</h3><p>Contato direto, rápido e sem burocracia.</p></div>
+      <div class="card"><h3>2️⃣ Entendemos sua necessidade</h3><p>Explicamos tudo com clareza e indicamos a melhor solução.</p></div>
+      <div class="card"><h3>3️⃣ Resolvemos com garantia</h3><p>Serviço bem feito, com suporte após a entrega.</p></div>
+    </div>
+  </section>
+
+  <section style="background:#020617; border-radius:24px; max-width:1200px; margin:40px auto; padding:60px 20px;">
+    <h2 style="text-align:center; color:#22c55e; margin-bottom:40px;">Por que confiar na DantasTec?</h2>
+    <div class="services">
+      <div class="card"><h3>✔ 20 anos de experiência</h3><p>Atuação sólida e comprovada em TI.</p></div>
+      <div class="card"><h3>✔ Atendimento humano</h3><p>Você fala direto com o técnico, sem enrolação.</p></div>
+      <div class="card"><h3>✔ Garantia de serviço</h3><p>Compromisso com qualidade e resultado.</p></div>
+    </div>
+  </section>
+
+  <section style="max-width:1200px; margin:auto; padding:60px 20px;">
+    <h2 style="text-align:center; color:#38bdf8; margin-bottom:40px;">O que nossos clientes dizem</h2>
+    <div class="services">
+      <div class="card"><p>“Atendimento rápido, explicou tudo com paciência e resolveu no mesmo dia.”</p><strong>Cliente Local</strong></div>
+      <div class="card"><p>“Preço justo e serviço de confiança. Recomendo.”</p><strong>Empresa Parceira</strong></div>
+      <div class="card"><p>“Finalmente alguém que fala de TI de forma simples.”</p><strong>Cliente Satisfeito</strong></div>
+    </div>
+  </section>
+
+  <section style="background:#020617; max-width:1200px; margin:60px auto 0; padding:60px 20px; border-radius:24px;">
+    <h2 style="text-align:center; color:#38bdf8; margin-bottom:30px;">Pronto para resolver seu problema de TI?</h2>
+    <p style="text-align:center; max-width:700px; margin:0 auto 35px; color:#cbd5f5;">Fale agora mesmo com a DantasTec e receba orientação clara, preço justo e solução garantida.</p>
+    <div style="text-align:center;">
+      <a class="cta" href="https://wa.me/5562985480467" target="_blank">💬 Falar com Especialista Agora</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 - DantasTec Informática | Soluções em TI com Qualidade Garantida</p>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/5562985480467" target="_blank">💬 WhatsApp</a>
+
+</body>
+</html>
